@@ -17,13 +17,13 @@ setup(
     long_description=desc,
     long_description_content_type='text/markdown',
     author='Sandro Gauci',
-    author_email='sandro@enablesecurity.com',
+    author_email='sandro@HatanHack.com',
     license='BSD License',
-    url='https://github.com/enablesecurity/wafw00f',
+    url='https://github.com/HatanHack/wafw00f',
     project_urls={
-        "Bug Tracker": "https://github.com/EnableSecurity/wafw00f/issues",
-        "Documentation": "https://github.com/EnableSecurity/wafw00f/wiki",
-        "Source Code": "https://github.com/EnableSecurity/wafw00f/tree/master"
+        "Bug Tracker": "https://github.com/HatanHack/wafw00f/issues",
+        "Documentation": "https://github.com/HatanHack/wafw00f/wiki",
+        "Source Code": "https://github.com/HatanHack/wafw00f/tree/master"
     },
     packages=find_packages(),
     install_requires=[

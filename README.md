@@ -1,5 +1,5 @@
 <h1 align="center">
-  <a href="https://github.com/enablesecurity/wafw00f"><img src="https://i.imgur.com/uAgp49o.png" alt="wafw00f"/></a>
+  <a href="https://github.com/HatanHack/wafw00f"><img src="https://i.imgur.com/uAgp49o.png" alt="wafw00f"/></a>
   <br>
   WAFW00F
 </h1>
@@ -7,21 +7,21 @@
   <b>The Web Application Firewall Fingerprinting Tool.</b>
   <br>
   <b>
-    &mdash; From <a href="https://enablesecurity.com">Enable Security</a>
+    &mdash; From <a href="https://HatanHack.com">Enable Security</a>
   </b>
 </p>
 <p align="center">
   <a href="https://docs.python.org/3/download.html">
     <img src="https://img.shields.io/badge/Python-3.x/2.x-green.svg">
   </a>
-  <a href="https://github.com/EnableSecurity/wafw00f/releases">
+  <a href="https://github.com/HatanHack/wafw00f/releases">
     <img src="https://img.shields.io/badge/Version-v2.3.2%20(stable)-blue.svg">
   </a>
-  <a href="https://github.com/EnableSecurity/wafw00f/blob/master/LICENSE">
+  <a href="https://github.com/HatanHack/wafw00f/blob/master/LICENSE">
     <img src="https://img.shields.io/badge/License-BSD%203%20Clause-orange.svg">
   </a>
-  <a href="https://app.travis-ci.com/github/EnableSecurity/wafw00f">
-    <img src="https://app.travis-ci.com/EnableSecurity/wafw00f.svg">
+  <a href="https://app.travis-ci.com/github/HatanHack/wafw00f">
+    <img src="https://app.travis-ci.com/HatanHack/wafw00f.svg">
   </a>
 </p>
 
@@ -37,7 +37,7 @@ To do its magic, WAFW00F does the following:
   returned and uses another simple algorithm to guess if a WAF or security
   solution is actively responding to our attacks.
 
-For further details, check out the source code on our [main repository](https://github.com/EnableSecurity/wafw00f).
+For further details, check out the source code on our [main repository](https://github.com/HatanHack/wafw00f).
 
 ## What does it detect?
 
@@ -286,7 +286,7 @@ docker run --rm -it wafw00f https://example.com
 
 Clone the repository:
 ```
-git clone https://github.com/enablesecurity/wafw00f.git
+git clone https://github.com/HatanHack/wafw00f.git
 ```
 Then:
 ```
@@ -296,17 +296,17 @@ python3 -m pip install .
 
 Or, by using pipx directly:
 ```
-pipx install git+https://github.com/EnableSecurity/wafw00f.git
+pipx install git+https://github.com/HatanHack/wafw00f.git
 ```
 
 ## Final Words
 
-__Questions?__ Pull up an [issue on GitHub Issue Tracker](https://github.com/enablesecurity/wafw00f/issues/new) or contact [me](mailto:sandro@enablesecurity.com).
-[Pull requests](https://github.com/enablesecurity/wafw00f/pulls), [ideas and issues](https://github.com/enablesecurity/wafw00f/issues) are highly welcome.
+__Questions?__ Pull up an [issue on GitHub Issue Tracker](https://github.com/HatanHack/wafw00f/issues/new) or contact [me](mailto:sandro@HatanHack.com).
+[Pull requests](https://github.com/HatanHack/wafw00f/pulls), [ideas and issues](https://github.com/HatanHack/wafw00f/issues) are highly welcome.
 
 Some useful links:
 
-- [Documentation/Wiki](https://github.com/enablesecurity/wafw00f/wiki/)
+- [Documentation/Wiki](https://github.com/HatanHack/wafw00f/wiki/)
 - [Pypi Package Repository](https://pypi.org/project/wafw00f)
 
 Presently being developed and maintained by:
